@@ -1,0 +1,71 @@
+.container {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    width: 400px;
+    border-radius: 20px;
+    background-color: purple;
+    padding: 10px;
+}
+
+.internal-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 450px;
+    width: 350px;
+    gap: 10px;
+}
+
+.display {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    color: gold;
+    font-size: 30px;
+    height: 125px;
+    width: 350px;
+    background-color: black;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: inset -5px -5px 0px 0px rgb(160, 5, 160);
+}
+
+.button-container {
+    color: white;
+    display: grid;
+    height: calc(450px - 125px);
+    width: 350px;
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.square,
+.symbols {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    background-color: gray;
+    border-radius: 20px;
+    box-shadow: 3px 3px 0px 0px rgb(70, 0, 70);
+}
+
+.symbols {
+    background-color: orange;
+}
+
+.square:hover {
+    background-color: rgb(165, 163, 163);
+    cursor: pointer;
+}
+
+.symbols:hover {
+    background-color: rgb(255, 204, 62);
+    cursor: pointer;
+}
