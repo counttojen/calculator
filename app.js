@@ -37,7 +37,7 @@ buttonValues.forEach(value =>{
         }
         let displayText = display.textContent;
         let lastChar = displayText[displayText.length - 1];
-        if(displayOperators.includes(lastChar) && displayOperators.includes(value)){
+        if((displayOperators.includes(lastChar) && displayOperators.includes(value))||(lastChar === "=")){
             return;
         }
         display.textContent += value;
